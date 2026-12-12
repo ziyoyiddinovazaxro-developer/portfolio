@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="profBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EDE9FE" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+    <linearGradient id="profAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D28D9" />
+      <stop offset="55%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#profBg)" />
+  <circle cx="300" cy="240" r="145" fill="url(#profAccent)" fill-opacity="0.14" />
+  <circle cx="300" cy="225" r="88" fill="url(#profAccent)" />
+  <path d="M145 505 C155 385, 445 385, 455 505 Z" fill="url(#profAccent)" />
+  <circle cx="300" cy="225" r="76" fill="#FFFFFF" fill-opacity="0.22" />
+  <text x="300" y="238" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="46" font-weight="800">ZZ</text>
+  <rect x="130" y="522" width="340" height="44" rx="22" fill="#FFFFFF" stroke="#A855F7" stroke-opacity="0.35" stroke-width="2" />
+  <text x="300" y="550" text-anchor="middle" fill="#25213A" font-family="Arial, sans-serif" font-size="16" font-weight="700">ZAXRO ZIYOYIDDINOVA • 16 YOSH</text>
+</svg>

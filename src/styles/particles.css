@@ -1,0 +1,47 @@
+.zaxro-bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.zaxro-mouse-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.zaxro-content-layer {
+  position: relative;
+  z-index: 5;
+}
+
+.zaxro-navbar-layer {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.zaxro-intro-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(64px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.ambient-star {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  animation: pulseSoft 4.2s ease-in-out infinite;
+}
